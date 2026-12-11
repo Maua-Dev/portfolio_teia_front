@@ -40,7 +40,7 @@ export default function CardPictureLayout({ memberName }: CardPictureFilterLayou
         <div 
           key={picture.id} 
           onClick={() => {
-            navigate(`/projectpage/${picture.id}`);
+            navigate(`/project-page/${picture.id}`);
             window.scrollTo(0, 0);
           }}
           className="group relative break-inside-avoid mb-5 rounded-3xl overflow-hidden shadow-sm hover:scale-[1.02] transition-transform duration-300 cursor-pointer"
