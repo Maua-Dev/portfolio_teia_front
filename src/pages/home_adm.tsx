@@ -2,7 +2,7 @@
 import { useState } from 'react';
 
 /* Components */
-import Header from '../components/header/header.tsx';
+import HeaderADM from '../components/header/header_adm.tsx';
 import Footer from '../components/footer/footer.tsx';
 import Carousel_image from '../components/carousel/carousel_image.tsx';
 import CardPictureLayout from '../components/card_pictures/card_picture_layout.tsx';
@@ -19,7 +19,7 @@ export default function HomeADM() {
 
   return (
     <div>
-      <Header open={ handlePopup }/>
+      <HeaderADM open={ handlePopup }/>
 
       <main className='px-20 py-5'>
         {/*Carousel*/}

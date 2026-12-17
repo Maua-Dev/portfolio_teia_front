@@ -4,16 +4,7 @@ import { useNavigate } from "react-router-dom";
 /* img */
 import logo_teia from "../../assets/logo/logo_teia_criativa.png"
 
-/* Components */
-import LoggedIn from "../logged_in/logged_in";
-
-
-/* Interfaces */
-interface HeaderProps{
-    open: () => void;
-}
-
-export default function Header({ open } : HeaderProps){
+export default function Header(){
     const navigate = useNavigate();
 
     return(
@@ -63,8 +54,7 @@ export default function Header({ open } : HeaderProps){
                     pt/en
                 </div>
             </section>
-            
-            <LoggedIn open={ open }/>
+        
         </header>
     );
 };
