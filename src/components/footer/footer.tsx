@@ -15,7 +15,7 @@ export default function Footer(){
                 backgroundRepeat: "no-repeat",
             }}
         >
-            <div className="flex divide-x divide-white/40 mt-4 items-stretch px-10 py-5 w-full justify-between">
+            <div className="flex divide-x divide-white/40 items-stretch px-10 py-5 w-full justify-between">
                 <div className="flex flex-col justify-center gap-2 pr-6 w-[22%] shrink-0">
                     <div 
                         onClick={() => navigate("/")} 

@@ -20,21 +20,19 @@ export default function App() {
   return (
     <div className="flex flex-col min-h-screen">
       <BrowserRouter>
-          <Header />            
-            <Routes>
-              {/* Visitor */}
-              <Route path="/" element={<Home />} />
-              <Route path="/contact" element={<Contact />} />
-              <Route path="/about" element={<About />} />
-              <Route path="/members" element={<Members />} />
-              <Route path="/project-page/:id" element={<ProjectPage />} />
-              <Route path="/selected-member/:id" element={<Selected_Member_Page />} />
+        <Routes>
+          {/* Visitor */}
+          <Route path="/" element={<Home />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/members" element={<Members />} />
+          <Route path="/project-page/:id" element={<ProjectPage />} />
+          <Route path="/selected-member/:id" element={<Selected_Member_Page />} />
 
-              {/* Member */}
-              <Route path="/home-adm" element={<HomeADM />} />
-              <Route path="/new-projects" element={<NewProcjects />} />
-            </Routes>
-          <Footer />
+          {/* Member */}
+          <Route path="/home-adm" element={<HomeADM />} />
+          <Route path="/new-projects" element={<NewProcjects />} />
+        </Routes>
       </BrowserRouter>
     </div>
   )
