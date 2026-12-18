@@ -9,17 +9,29 @@ import CardPictureLayout from '../components/card_pictures/card_picture_layout.t
 import FilterADM from '../components/filter/filter-adm.tsx';
 import { ScrollToTopButton } from '../components/scroll_up/scroll.tsx';
 import ExitEditLogin from '../components/pop-up/exit_or_edit_login.tsx';
+import EditLogin from '../components/pop-up/edit_login.tsx';
+
+/* Mock Repository */
+import { usersADM } from "../data/users_mock.ts"
 
 export default function HomeADM() {
   const [ isPopupOpen, setIsPopupOpen ] = useState<boolean>(false)
+  const [ isPopupEditOpen, setIsPopupEditOpen ] = useState<boolean>(false)
 
-  function handlePopup(){
+  const currentUser = usersADM[1]; // edit in the future
+
+  // functions
+  function handlePopupExitEdit(){
       setIsPopupOpen((isPopupOpen) => !isPopupOpen)
+  }
+
+  function handlePopupEdit(){
+      setIsPopupEditOpen((isPopupEditOpen) => !isPopupEditOpen)
   }
 
   return (
     <div>
-      <HeaderADM open={ handlePopup }/>
+      <HeaderADM open={ handlePopupExitEdit } user={ currentUser } />
 
       <main className='px-20 py-5'>
         {/*Carousel*/}
@@ -36,7 +48,9 @@ export default function HomeADM() {
           <CardPictureLayout />
         </section>
         
-        {isPopupOpen && <ExitEditLogin exit={handlePopup} />}
+        {isPopupOpen && <ExitEditLogin exit={handlePopupExitEdit} edit={handlePopupEdit}/>}
+
+        {isPopupEditOpen && <EditLogin exitPopup={handlePopupEdit} user={ currentUser } />}
 
         <ScrollToTopButton />
       </main>

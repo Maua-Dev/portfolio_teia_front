@@ -4,9 +4,10 @@ import teia_logo from "../../assets/logo/logo_teia_criativa.png";
 /* Interface */
 interface ExitEditLoginProps{
     exit: () => void;
+    edit: () => void;
 }
 
-export default function ExitEditLogin({ exit } : ExitEditLoginProps) {
+export default function ExitEditLogin({ exit, edit } : ExitEditLoginProps) {
     return (
         <section className="fixed top-1 right-10 z-50 flex flex-col gap-5 w-[400px] bg-white rounded-2xl border border-gray-800 px-6 py-5 shadow-lg font-work-sans">
             <div className="flex items-center gap-3">
@@ -36,6 +37,10 @@ export default function ExitEditLogin({ exit } : ExitEditLoginProps) {
                 <button
                     type="button"
                     className="flex-1 py-2.5 px-4 rounded-full bg-[#191638] hover:bg-[#25214f] text-white text-sm font-medium transition cursor-pointer"
+                    onClick={() => {
+                        edit();
+                        exit();
+                    }}
                 >
                     Editar
                 </button>
