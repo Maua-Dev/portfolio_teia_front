@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 import logo_teia from "../../assets/logo/logo_teia_criativa.png"
 
 /* Mock Repository Props*/
-import { usersADM, type UsersADMProps } from "../../data/users_mock";
+import type { UsersADMProps } from "../../data/users_mock";
 
 /* Interfaces */
 interface HeaderProps{

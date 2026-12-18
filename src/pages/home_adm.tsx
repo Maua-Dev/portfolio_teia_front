@@ -18,7 +18,7 @@ export default function HomeADM() {
   const [ isPopupOpen, setIsPopupOpen ] = useState<boolean>(false)
   const [ isPopupEditOpen, setIsPopupEditOpen ] = useState<boolean>(false)
 
-  const currentUser = usersADM[1]; // edit in the future
+  const currentUser = usersADM[0]; // edit in the future
 
   // functions
   function handlePopupExitEdit(){
