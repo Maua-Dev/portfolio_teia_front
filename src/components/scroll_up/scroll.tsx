@@ -14,6 +14,7 @@ export function ScrollToTopButton() {
       className="sticky bottom-6 z-50 ml-auto mr-6 mt-[300px] flex items-center gap-2 rounded-full bg-[#272152] px-4 py-2 text-white cursor-pointer"
     >
       <span>Ir para o topo</span>
+      
       <GoArrowUp className="font-bold" />
     </button>
   );

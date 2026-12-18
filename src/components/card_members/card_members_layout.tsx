@@ -18,7 +18,7 @@ export default function CardMambersLayout() {
         <div
           key={member.id}
           className="w-full aspect-square object-cover group relative break-inside-avoid mb-5 rounded-3xl overflow-hidden shadow-sm hover:scale-[1.02] transition-transform duration-300 cursor-pointer"
-          onClick={() => navigate(`/selected_member/${member.id}`)}
+          onClick={() => navigate(`/selected-member/${member.id}`)}
         >
           <img 
             src={member.url_image}
